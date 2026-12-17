@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "model": "google/gemma-4-E2B-it",
+  "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "mode_supported": true,
+  "reasoning_effort": null,
+  "context_length": 131072,
+  "reasoning_parser": "gemma4",
+  "tool_parser": "gemma4",
+  "chat_template_sha256": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5",
+  "history_encoding": "reasoning_field",
+  "precision": "bfloat16",
+  "native_defaults_overridden": true,
+  "sampling_reference": "https://huggingface.co/google/gemma-4-E2B-it/blob/main/README.md",
+  "sampling": {
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "temperature": 1.0,
+    "top_k": 64,
+    "top_p": 0.95
+  },
+  "max_tokens": null,
+  "output_budget_source": "Campaign: no artificial output cap; bounded by the native model context",
+  "sampling_selection": "Author general-purpose recommendations (same as Maritaca's Gemma 4 E4B profile)",
+  "references": [
+    "https://huggingface.co/google/gemma-4-E2B-it/blob/main/README.md",
+    "https://huggingface.co/google/gemma-4-E2B-it"
+  ],
+  "name": "gemma-4-e2b-thinking",
+  "mode": "thinking",
+  "enable_thinking": true,
+  "chat_template_kwargs": {
+    "preserve_thinking": true
+  },
+  "history_policy": "Native pinned template; preserve_thinking=true; template controls which prior turns are retained"
+}

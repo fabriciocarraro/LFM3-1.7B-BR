@@ -1,0 +1,32 @@
+{
+  "gemma-4-e2b": {
+    "nome": "Gemma 4 E2B",
+    "organizacao": "Google",
+    "modos_avaliados": [
+      "thinking",
+      "instruct"
+    ],
+    "parametros_b": 5.1,
+    "tipo_tamanho": "effective"
+  },
+  "minicpm5-2b": {
+    "nome": "MiniCPM5-2B",
+    "organizacao": "OpenBMB",
+    "modos_avaliados": [
+      "thinking",
+      "instruct"
+    ],
+    "parametros_b": 2.52,
+    "tipo_tamanho": "total"
+  },
+  "qwen3.5-2b": {
+    "nome": "Qwen3.5-2B",
+    "organizacao": "Qwen · Alibaba",
+    "modos_avaliados": [
+      "thinking",
+      "instruct"
+    ],
+    "parametros_b": 2.3,
+    "tipo_tamanho": "total_with_vision"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "model": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "mode_supported": true,
+  "reasoning_effort": null,
+  "context_length": 262144,
+  "reasoning_parser": "qwen3",
+  "tool_parser": "qwen3_coder",
+  "chat_template_sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+  "history_encoding": "reasoning_field",
+  "precision": "bfloat16",
+  "native_defaults_overridden": true,
+  "sampling_reference": "https://huggingface.co/Qwen/Qwen3.5-2B/raw/main/README.md",
+  "template_note": "The checkpoint's native template (without the history adaptation Maritaca applied to Qwen3.5-4B, which was not published). In Qwen3.5-2B/0.8B the native template turns thinking off by default, so enable_thinking is always explicit.",
+  "references": [
+    "https://huggingface.co/Qwen/Qwen3.5-2B/raw/main/README.md",
+    "https://huggingface.co/Qwen/Qwen3.5-2B"
+  ],
+  "name": "qwen3.5-2b-instruct",
+  "mode": "instruct",
+  "enable_thinking": false,
+  "sampling": {
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "repetition_penalty": 1.0,
+    "temperature": 0.7,
+    "top_k": 20,
+    "top_p": 0.8
+  },
+  "max_tokens": 32768,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "sampling_selection": "Same choice as Maritaca's Qwen3.5-4B instruct profile (non-thinking 0.7/0.8/pp1.5), for comparability",
+  "output_budget_source": "Author Best Practices: 32768 general"
+}

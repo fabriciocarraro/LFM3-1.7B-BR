@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "mode_supported": true,
+  "reasoning_effort": null,
+  "history_encoding": "reasoning_field",
+  "precision": "bfloat16",
+  "native_defaults_overridden": true,
+  "max_tokens": null,
+  "output_budget_source": "Campaign: no artificial output cap; bounded by the native model context",
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "context_length": 131072,
+  "reasoning_parser": "qwen3",
+  "tool_parser": "minicpm5",
+  "sampling": {
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "temperature": 1.0,
+    "top_k": 0,
+    "top_p": 0.95
+  },
+  "chat_template_sha256": "bc1f78ef8a86b6bdf64a056cf89dd0ac506db4f198ab363d85168e2500ab44dd",
+  "sampling_reference": "https://huggingface.co/openbmb/MiniCPM5-2B/raw/main/README.md",
+  "sampling_selection": "Author's recommendation (temperature 1.0, top_p 0.95, min_p 0.0); neutral top_k and repetition_penalty 1.0, as Maritaca does when the author leaves them unspecified",
+  "template_note": "Hybrid model: the template uses enable_thinking and <think> tags; qwen3 reasoning parser (the card names none for vLLM) and minicpm5 tool parser (named by the author).",
+  "references": [
+    "https://huggingface.co/openbmb/MiniCPM5-2B"
+  ],
+  "enable_thinking": true,
+  "chat_template_kwargs": {
+    "enable_thinking": true
+  },
+  "name": "minicpm5-2b-thinking",
+  "mode": "thinking"
+}
